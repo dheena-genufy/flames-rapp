@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLAMES 🔥 - Find Your Relationship Destiny</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+    
+    <div class="container glass-card">
+        <header>
+            <h1 class="logo">FLAMES <span class="emoji-spin">🔥</span></h1>
+            <p class="tagline">Find your relationship destiny 💫</p>
+        </header>
+
+        <div class="input-group">
+            <div class="input-wrapper">
+                <input type="text" id="boyName" placeholder="Your Name" autocomplete="off">
+            </div>
+            <div class="input-wrapper">
+                <input type="text" id="girlName" placeholder="Crush's Name" autocomplete="off">
+            </div>
+        </div>
+        
+        <div class="error-msg" id="errorMsg"></div>
+
+        <div class="actions">
+            <button id="calculateBtn" class="primary-btn">Calculate Destiny</button>
+            <button id="resetBtn" class="secondary-btn">Reset</button>
+        </div>
+
+        <div class="result-container" id="resultContainer">
+            <div class="loader hidden" id="loader">
+                <div class="spinner"></div>
+                <p>Consulting the stars...</p>
+            </div>
+            
+            <div class="result-content hidden" id="resultContent">
+                <div class="emoji-result" id="resultEmoji"></div>
+                <h2 class="text-result" id="resultText"></h2>
+                <div class="result-desc" id="resultDesc"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
